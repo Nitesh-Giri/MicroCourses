@@ -6,12 +6,17 @@ import courseRoute from "./routes/course.route.js"
 import userRoute from "./routes/user.route.js"
 import adminRoute from "./routes/admin.route.js"
 import cors from "cors"
+import path from "path"
 
 import fileUpload from "express-fileupload";
 import cookieParser from "cookie-parser";
 
 dotenv.config()
 const app = express()
+
+
+const __dirname = path.resolve();
+
 
 //middleware
 app.use(express.json());
@@ -45,6 +50,12 @@ await mongoose.connect(DB_URI).then(() => {
 app.use("/api/v1/course", courseRoute);
 app.use("/api/v1/user", userRoute);
 app.use("/api/v1/admin", adminRoute);
+
+app.use(express.static(path.join(__dirname, "/frontend/dist")));
+
+app.get("*", (_, res) => {
+  res.sendFile(path.resolve(__dirname, "frontend", "dist", "index.html"));
+});
 
 // cloudinary configuration code
 cloudinary.config({ 
