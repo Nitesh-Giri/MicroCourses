@@ -1,6 +1,6 @@
 # MicroCourses
-
-MicroCourses is a modern course-selling platform designed to connect educators with learners. It provides a seamless experience for creating, managing, and purchasing courses.
+## The Website Is Live! <br>
+[Here]((https://microcourses.onrender.com/)) you go!
 
 ## Features
 
