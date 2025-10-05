@@ -1,6 +1,6 @@
 # MicroCourses
 ## The Website Is Live! <br>
-[Here]((https://microcourses.onrender.com/)) you go!
+[Here](https://microcourses.onrender.com/) you go!
 
 ## Features
 
