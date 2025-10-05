@@ -22,7 +22,7 @@ function Buy() {
   useEffect(() => {
     const fetchCourse = async () => {
       try {
-        const res = await axios.get(`http://localhost:4001/api/v1/course/${courseId}`);
+        const res = await axios.get(`https://microcourses.onrender.com/api/v1/course/${courseId}`);
         setCourse(res.data.course);
       } catch (err) {
         toast.error("Failed to fetch course details");
@@ -57,7 +57,7 @@ function Buy() {
     try {
       setLoading(true);
       const response = await axios.post(
-        `http://localhost:4001/api/v1/course/buy/${courseId}`,
+        `https://microcourses.onrender.com/api/v1/course/buy/${courseId}`,
         {},
         {
           headers: {

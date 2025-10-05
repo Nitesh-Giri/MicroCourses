@@ -22,7 +22,7 @@ function OurCourses() {
         const fetchCourses = async () => {
           try {
             const response = await axios.get(
-              "http://localhost:4001/api/v1/course/all",
+              "https://microcourses.onrender.com/api/v1/course/all",
               { withCredentials: true }
             );
             setCourses(response.data?.courses || []);
@@ -41,7 +41,7 @@ function OurCourses() {
       const handleDelete = async (courseId) => {
         try {
           const response = await axios.delete(
-            `http://localhost:4001/api/v1/course/delete/${courseId}`,
+            `https://microcourses.onrender.com/api/v1/course/delete/${courseId}`,
             {
               headers: {
                 Authorization: `Bearer ${token}`,

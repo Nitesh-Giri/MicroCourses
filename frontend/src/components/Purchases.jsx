@@ -39,7 +39,7 @@ function Purchases() {
 
       try {
         const response = await axios.get(
-          "http://localhost:4001/api/v1/user/purchased",
+          "https://microcourses.onrender.com/api/v1/user/purchased",
           {
             headers: {
               Authorization: `Bearer ${token}`,
@@ -60,7 +60,7 @@ function Purchases() {
   //logout
   const handleLogout = async () => {
     try {
-      const response = await axios.post("http://localhost:4001/api/v1/user/logout", {
+      const response = await axios.post("https://microcourses.onrender.com/api/v1/user/logout", {
         withCredentials: true,
       });
       toast.success(response.data.message);

@@ -34,7 +34,7 @@ function Courses() {
     const fetchCourses = async () => {
       try {
         const response = await axios.get(
-          "http://localhost:4001/api/v1/course/all",
+          "https://microcourses.onrender.com/api/v1/course/all",
           { withCredentials: true }
         );
         setCourses(response.data?.courses || []);
@@ -60,7 +60,7 @@ function Courses() {
       }
       try {
         const response = await axios.get(
-          "http://localhost:4001/api/v1/user/purchased",
+          "https://microcourses.onrender.com/api/v1/user/purchased",
           {
             headers: {
               Authorization: `Bearer ${token}`,
@@ -84,7 +84,7 @@ function Courses() {
   const handleLogout = async () => {
     try {
       const response = await axios.post(
-        "http://localhost:4001/api/v1/user/logout",
+        "https://microcourses.onrender.com/api/v1/user/logout",
         { withCredentials: true }
       );
       toast.success(response.data.message);

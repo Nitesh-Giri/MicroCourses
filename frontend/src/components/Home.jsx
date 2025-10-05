@@ -31,7 +31,7 @@ function Home() {
     const fetchCourses = async () => {
       try {
         const response = await axios.get(
-            "http://localhost:4001/api/v1/course/all",
+            "https://microcourses.onrender.com/api/v1/course/all",
             {
                 withCredentials: true,
             }
@@ -49,7 +49,7 @@ function Home() {
     // logout
     const handleLogout = async () => {
       try {
-        const response = await axios.post("http://localhost:4001/api/v1/user/logout", {}, {
+        const response = await axios.post("https://microcourses.onrender.com/api/v1/user/logout", {}, {
           withCredentials: true,
         });
     

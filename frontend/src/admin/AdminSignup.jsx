@@ -20,7 +20,7 @@ function AdminSignup() {
   
     try {
       const response = await axios.post(
-        "http://localhost:4001/api/v1/admin/signup",
+        "https://microcourses.onrender.com/api/v1/admin/signup",
         {
           firstName,
           lastName,

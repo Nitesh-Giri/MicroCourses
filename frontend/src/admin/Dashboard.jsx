@@ -6,7 +6,7 @@ import axios from "axios";
 function Dashboard() {
   const handleLogout = async () => {
     try {
-      const response = await axios.get("http://localhost:4001/api/v1/admin/logout", {
+      const response = await axios.get("https://microcourses.onrender.com/api/v1/admin/logout", {
         withCredentials: true,
       });
       toast.success(response.data.message);
